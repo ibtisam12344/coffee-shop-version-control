@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Coffee Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">FRESH • SIMPLE • DELICIOUS</p>
+      <h1>Campus Coffee Shop</h1>
+      <p class="subtitle">Choose your items and place your order.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Our Menu</h2>
+      <div class="menu-item">
+        <div><strong>Coffee</strong><p>Freshly brewed coffee</p></div>
+        <strong id="coffee-price">Rs. 200</strong>
+      </div>
+      <div class="menu-item">
+        <div><strong>Sandwich</strong><p>Fresh sandwich</p></div>
+        <strong id="sandwich-price">Rs. 300</strong>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Your Order</h2>
+      <label class="choice"><input type="checkbox" id="coffee"> Coffee</label>
+      <label class="choice"><input type="checkbox" id="sandwich"> Sandwich</label>
+      <button id="calculate-btn">Calculate Total</button>
+      <p class="total">Total: <span id="total">Rs. 0</span></p>
+      <button id="pay-btn" class="secondary">Process Payment</button>
+      <p id="message" role="status"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Update Menu Prices</h2>
+      <div class="price-form">
+        <label>Coffee price (Rs.) <input type="number" id="new-coffee-price" min="0" value="200"></label>
+        <label>Sandwich price (Rs.) <input type="number" id="new-sandwich-price" min="0" value="300"></label>
+      </div>
+      <button id="update-btn" class="secondary">Update Prices</button>
+    </section>
+    <footer>Software Construction • Version Control Lab</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
